@@ -6,6 +6,17 @@ import { Eyebrow, Heading, Kbd, Section } from './ui'
 // instalada.
 const RELEASES = [
   {
+    version: '1.5',
+    title: 'Middle click with three fingers',
+    body: (
+      <>
+        Tap or click the trackpad with three fingers for a middle click, anywhere in
+        macOS. It is off until you turn it on from the menu bar icon. The icon itself can
+        now be hidden: open the app again to bring it back.
+      </>
+    ),
+  },
+  {
     version: '1.4',
     title: 'Works on macOS 27',
     body: (

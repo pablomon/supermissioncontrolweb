@@ -24,7 +24,7 @@ const QUESTIONS = [
   },
   {
     q: 'Will I notice it running?',
-    a: 'It runs from the menu bar, with no Dock icon and no window of its own. It only does any work while Mission Control is open, and has no noticeable effect on performance or battery.',
+    a: 'It runs from the menu bar, with no Dock icon and no window of its own, and you can hide the menu bar icon too. It only does any work while Mission Control is open, unless you turn on the optional three-finger middle click, which works everywhere. It has no noticeable effect on performance or battery.',
   },
   {
     q: 'How many Macs does one license cover?',
