@@ -3,26 +3,26 @@
     <channel>
         <title>SuperMissionControl</title>
         <item>
-            <title>1.5</title>
-            <pubDate>Fri, 25 Dec 2026 09:17:09 +0100</pubDate>
+            <title>1.5.1</title>
+            <pubDate>Sun, 27 Dec 2026 23:47:08 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://www.supermissioncontrol.com/release-notes/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Middle click with three fingers</h3>
+            <description><![CDATA[<h3>Three-finger click fixed</h3>
 <ul>
-  <li>Tap or click the trackpad with three fingers for a middle click, anywhere in
-      macOS. It is off until you turn it on from the menu bar icon.</li>
-  <li>The menu bar icon can be hidden. Open the app again to bring it back.</li>
+  <li>Clicking the trackpad with three fingers could open the context menu or do
+      nothing instead of a middle click. It now does the same as a three-finger
+      tap.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://www.supermissioncontrol.com/releases/SuperMissionControl-1.5.dmg" length="2910049" type="application/octet-stream" sparkle:edSignature="IAoOrgGZizlcrsID6763eQwI0E2yx6YAzUDeLzMCo3VQQIQ/IFj8dniPzBa0/mGUhelrhqRZKLCI8FbR6ylIDw=="/>
+            <enclosure url="https://www.supermissioncontrol.com/releases/SuperMissionControl-1.5.1.dmg" length="2910054" type="application/octet-stream" sparkle:edSignature="ig+JDskRd8yUG9DsplMqYXOlpMnoNHCQtqeMoT5ErMamFyCUtQaY4OdEdcLGdZIDSyIq9tegfKzh/yqI4wi3CQ=="/>
             <sparkle:deltas>
-                <enclosure url="https://www.supermissioncontrol.com/releases/SuperMissionControl12-11.delta" sparkle:deltaFrom="11" length="139894" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="csD2R+d/LAs+ED44k76rESgS0/7WLEPTb2X5RVbo4c7TQ9zy/u9jZSlZ2n69l3thyGwFSe6d+nHnc8AUJk3VDA=="/>
-                <enclosure url="https://www.supermissioncontrol.com/releases/SuperMissionControl12-9.delta" sparkle:deltaFrom="9" length="147282" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Nvr21fwWyLn5Tb6lJTn0pik8dTiIqiKHLkICGyzLvUdSp+GKYzWPJ7qlNvrm2nlCxiuz0APNN3TvoGYopEz4BA=="/>
-                <enclosure url="https://www.supermissioncontrol.com/releases/SuperMissionControl12-8.delta" sparkle:deltaFrom="8" length="185822" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ggT8znDjQhMSCgoszwcxiKP79wZ6nhcltKplUSFU7qfgcujtkbHNlsCUEiCl4b3eJWrbpttNN6QRcDW5Wu2XCg=="/>
-                <enclosure url="https://www.supermissioncontrol.com/releases/SuperMissionControl12-7.delta" sparkle:deltaFrom="7" length="193806" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3ip6dUGrvc5Bh1fwC8hLgjGIAQJWbh15+09CjJv2yiGZ2bk69sUTmYlMNO+Myr/KYNRqQHptJbLZ7lHubzgrCg=="/>
-                <enclosure url="https://www.supermissioncontrol.com/releases/SuperMissionControl12-6.delta" sparkle:deltaFrom="6" length="200238" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="alpfsUEouSHqhF8IP1EIBAhcwcQL/rPZ+YNGd1ku/BMpk83eaAbHpC2IH90EOou2COfbk76TmlM3/a7bhBcFCQ=="/>
+                <enclosure url="https://www.supermissioncontrol.com/releases/SuperMissionControl13-12.delta" sparkle:deltaFrom="12" length="37670" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="U5/5E6pFYxvMoJttC7nFU90/86af0tjNl7oHNDACtwqflKbJV9fcwv1BdMyt744yZFCadkw1Ox5JhafezT7gAg=="/>
+                <enclosure url="https://www.supermissioncontrol.com/releases/SuperMissionControl13-11.delta" sparkle:deltaFrom="11" length="139386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VV+6ACH2x1PU6n8aIyMfd0zoKd//xE3kRE0eCVN7NyDO9ccCUX4zTvGIzBu6iyh4117/Te336n0ZPFzjLmd5BQ=="/>
+                <enclosure url="https://www.supermissioncontrol.com/releases/SuperMissionControl13-9.delta" sparkle:deltaFrom="9" length="146386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SQ+1dKo3tBEVrjhwP3JTYFtgIg3h18QWKkGqDDlRKIk4ZHf7ckseGDzNzPP6S0+SMZTiU7AwSFzJ2Tt+SjbeAA=="/>
+                <enclosure url="https://www.supermissioncontrol.com/releases/SuperMissionControl13-8.delta" sparkle:deltaFrom="8" length="185670" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MjeLroWZpK5AEGcoEibBKaWTofp7X8NNDR2CUr1zzJQAFOm5WygIqBUNShAkpfzUpKMCtTAOnh7EWjpkJyZOCQ=="/>
+                <enclosure url="https://www.supermissioncontrol.com/releases/SuperMissionControl13-7.delta" sparkle:deltaFrom="7" length="193358" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JUxmMh5mTqTVHsPgFMV4A5LCTkVVBVfEEnL+VTSHYx0hz6nPJg6jjmFRClgbJGb1Kz7rJSpiSPhva5QZSQL1AA=="/>
             </sparkle:deltas>
         </item>
     </channel>

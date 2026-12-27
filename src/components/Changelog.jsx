@@ -6,6 +6,16 @@ import { Eyebrow, Heading, Kbd, Section } from './ui'
 // instalada.
 const RELEASES = [
   {
+    version: '1.5.1',
+    title: 'Three-finger click fixed',
+    body: (
+      <>
+        Clicking the trackpad with three fingers could open the context menu or do nothing
+        instead of a middle click. It now does the same as a three-finger tap.
+      </>
+    ),
+  },
+  {
     version: '1.5',
     title: 'Middle click with three fingers',
     body: (
