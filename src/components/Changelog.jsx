@@ -6,6 +6,18 @@ import { Eyebrow, Heading, Kbd, Section } from './ui'
 // instalada.
 const RELEASES = [
   {
+    version: '1.5.2',
+    title: 'Force quit works on apps that resist it',
+    body: (
+      <>
+        Some frozen apps ignored force quit and stayed open. They now get up to three
+        seconds to quit and are then closed for good, along with the helper processes they
+        started. Closing Mission Control with ⌥ held down no longer leaves force quit
+        switched on.
+      </>
+    ),
+  },
+  {
     version: '1.5.1',
     title: 'Three-finger click fixed',
     body: (
