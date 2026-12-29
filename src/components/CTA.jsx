@@ -17,7 +17,8 @@ export default function CTA() {
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-lg text-pretty text-ink-300">
             The trial lasts {config.trial.days} days and behaves exactly like the paid version. If
-            you decide against it, moving {config.name} to the Trash removes it completely.
+            you decide against it, move {config.name} to the Trash. Only its trial or license
+            record, its settings and a small log stay behind.
           </p>
           <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
             {trialAction && <Button href={trialAction.href}>{trialAction.label}</Button>}

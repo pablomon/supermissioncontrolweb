@@ -4,7 +4,7 @@ import { Eyebrow, Heading, Section } from './ui'
 const QUESTIONS = [
   {
     q: 'Why does it need the Accessibility permission?',
-    a: `Because pressing the buttons of another app’s window is something macOS puts behind that permission. It is the only one ${config.name} requests, you grant it by hand in System Settings, and you can revoke it at any time. It asks for no access to your files, camera or network.`,
+    a: `Because pressing the buttons of another app’s window is something macOS puts behind that permission. It is the only one ${config.name} requests, you grant it by hand in System Settings, and you can revoke it at any time. It asks for no access to your files or camera.`,
   },
   {
     q: 'Aren’t there already traffic lights on every thumbnail?',
@@ -20,11 +20,15 @@ const QUESTIONS = [
   },
   {
     q: 'Is it on the Mac App Store?',
-    a: 'No, and it can’t be. App Store apps are kept isolated from each other, and controlling another app’s windows is this app’s entire purpose. Apple still reviews every version before it reaches you, and the app updates itself automatically.',
+    a: 'No, and it can’t be. App Store apps are kept isolated from each other, and controlling another app’s windows is this app’s entire purpose. Apple scans every version for malware before it reaches you, and the app updates itself automatically.',
   },
   {
     q: 'Will I notice it running?',
     a: 'It runs from the menu bar, with no Dock icon and no window of its own, and you can hide the menu bar icon too. It only does any work while Mission Control is open, unless you turn on the optional three-finger middle click, which works everywhere. It has no noticeable effect on performance or battery.',
+  },
+  {
+    q: 'There are free apps for this. Why pay for this one?',
+    a: `If all you want is to close windows from Mission Control, a free app may be enough. This one brings together the three window buttons, the keyboard shortcuts, force quit with ⌥ and a three-finger middle click. It is notarized by Apple and works on macOS ${config.requirements.minMacOS} to ${config.requirements.latestTested}, on Intel and Apple silicon. Try all of it free for ${config.trial.days} days, then decide.`,
   },
   {
     q: 'How many Macs does one license cover?',

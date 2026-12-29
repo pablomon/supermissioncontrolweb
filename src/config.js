@@ -86,7 +86,11 @@ export const config = {
     changelog: '/release-notes/',
   },
 
-  copyright: `© ${new Date().getFullYear()} Pablo Monteserín. Not affiliated with Apple Inc.`,
+  // `year` es solo el que sale en el HTML compilado; el navegador pone el actual.
+  copyright: {
+    year: 2026,
+    holder: 'Pablo Monteserín. Not affiliated with Apple Inc.',
+  },
 }
 
 export const priceLabel = `${config.price.symbol}${config.price.amount}`

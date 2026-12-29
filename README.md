@@ -9,6 +9,14 @@ npm run build    # → dist/
 npm run preview  # serve the build
 ```
 
+`npm run build` runs Vite and then `scripts/prerender.js`, which writes the full
+content of the three pages into their HTML. In the browser, `src/mount.jsx` hydrates
+it. Anything that differs between build and browser (dates, `window`) belongs in an
+effect, never in the render.
+
+A new page needs an entry in `vite.config.js`, in `src/prerender.jsx` and in
+`public/sitemap.xml`.
+
 ## What to edit
 
 **`src/config.js` holds everything that changes when the product does** — price,

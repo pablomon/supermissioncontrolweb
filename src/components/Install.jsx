@@ -5,7 +5,7 @@ const STEPS = [
   {
     n: '1',
     title: 'Drag it to Applications',
-    body: `A signed disk image of ${config.trial.sizeMB} MB, with no installer and no helper tool. Removing ${config.name} later is a matter of moving it to the Trash.`,
+    body: `A signed disk image of ${config.trial.sizeMB} MB, with no installer and no helper tool. To remove ${config.name} later, move it to the Trash: only its trial or license record, its settings and a small log stay behind.`,
   },
   {
     n: '2',
@@ -15,7 +15,7 @@ const STEPS = [
   {
     n: '3',
     title: 'Open Mission Control',
-    body: 'Point at any window and the control appears over its traffic light. Launch at login is a menu bar option you can turn on later, or leave off.',
+    body: 'Point at any window and the control appears over its traffic light. The app is set to open at login; you can turn that off in the welcome window, or later from the menu bar.',
   },
 ]
 
@@ -64,8 +64,8 @@ export default function Install() {
         />
         <Fact
           label="Privacy"
-          value="No network, no accounts"
-          detail="Nothing is collected or sent, and it runs offline"
+          value="No tracking, no accounts"
+          detail="It only goes online to check for updates and your license"
         />
       </div>
     </Section>

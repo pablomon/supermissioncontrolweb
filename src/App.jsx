@@ -2,6 +2,7 @@ import Nav from './components/Nav'
 import Hero from './components/Hero'
 import Keyboard from './components/Keyboard'
 import ForceQuit from './components/ForceQuit'
+import MiddleClick from './components/MiddleClick'
 import Install from './components/Install'
 import Pricing from './components/Pricing'
 import FAQ from './components/FAQ'
@@ -16,6 +17,7 @@ export default function App() {
         <Hero />
         <Keyboard />
         <ForceQuit />
+        <MiddleClick />
         <Install />
         <Pricing />
         <FAQ />
