@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { buyAction, config } from '../config'
+import { buyAction, config, trialAction } from '../config'
 import AppIcon from './AppIcon'
 
 // Rutas absolutas, no anclas sueltas: el nav lo comparten la portada y
@@ -9,6 +9,13 @@ const LINKS = [
   { href: '/#faq', label: 'FAQ' },
   { href: '/#pricing', label: 'Pricing' },
 ]
+
+// La prueba primero, como en la portada: casi nadie compra sin probar, y la compra
+// sigue a mano en «Pricing». Sin prueba que ofrecer, vuelve a la compra.
+// En el móvil va la etiqueta corta: con la larga, el nombre se parte en dos líneas.
+const navAction = trialAction
+  ? { ...trialAction, short: 'Free trial' }
+  : { href: buyAction.href, label: buyAction.short, short: buyAction.short }
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false)
@@ -43,10 +50,11 @@ export default function Nav() {
         </ul>
 
         <a
-          href={buyAction.href}
-          className="ml-auto rounded-lg bg-white px-4 py-2 text-sm font-semibold text-ink-950 transition hover:bg-ink-100 md:ml-0"
+          href={navAction.href}
+          className="ml-auto whitespace-nowrap rounded-lg bg-white px-4 py-2 text-sm font-semibold text-ink-950 transition hover:bg-ink-100 md:ml-0"
         >
-          {buyAction.short}
+          <span className="sm:hidden">{navAction.short}</span>
+          <span className="hidden sm:inline">{navAction.label}</span>
         </a>
       </nav>
     </header>
