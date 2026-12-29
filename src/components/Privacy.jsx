@@ -21,6 +21,10 @@ const POINTS = [
     title: 'What stays on your Mac',
     body: 'When your trial started and, once you have a licence, its key and your purchase email. They live in your keychain and in a file in your own Library folder. Your settings are kept there too, along with a small log of what the app did, including the names of the apps whose windows you closed. The log is never sent anywhere. Deleting the app leaves all of this behind; the trial date is kept so that reinstalling does not hand out a second trial.',
   },
+  {
+    title: 'What this website counts',
+    body: 'This is about the website, not the app. It counts visits with Cloudflare Web Analytics, which does not use cookies, and it keeps a daily total of how many times the trial is downloaded. That total is only a number: nothing about you or your Mac is stored with it.',
+  },
 ]
 
 export default function Privacy() {

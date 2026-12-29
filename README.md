@@ -14,8 +14,11 @@ content of the three pages into their HTML. In the browser, `src/mount.jsx` hydr
 it. Anything that differs between build and browser (dates, `window`) belongs in an
 effect, never in the render.
 
-A new page needs an entry in `vite.config.js`, in `src/prerender.jsx` and in
-`public/sitemap.xml`.
+A new page needs an entry in `vite.config.js`, in `src/prerender.jsx`, in `src/llms.js`
+and in `public/sitemap.xml`.
+
+`src/llms.js` builds `/llms.txt`, a plain summary of the site for AI assistants, from the
+same config and FAQ as the pages. Unknown addresses get `public/404.html` with a 404.
 
 ## What to edit
 
@@ -29,6 +32,12 @@ The two links that are placeholders today:
 |---|---|
 | `checkoutUrl` | The Lemon Squeezy checkout link for the license product |
 | `trial.downloadUrl` | The signed, notarized `.dmg` |
+
+## Trial downloads
+
+`worker/index.js` counts browser downloads of `/SuperMissionControl.dmg` per day (UTC).
+Read them in the Cloudflare dashboard, in the KV namespace bound as `NOTIFY`: keys
+`downloads:YYYY-MM-DD`. App updates come from `/releases/` and are not counted.
 
 ## Structure
 

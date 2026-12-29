@@ -28,7 +28,7 @@ try {
     },
   })
 
-  const { render } = await import(new URL('prerender.js', temp))
+  const { llmsText, render } = await import(new URL('prerender.js', temp))
   for (const [file, content] of render()) {
     const path = new URL(file, dist)
     const html = await readFile(path, 'utf8')
@@ -37,6 +37,9 @@ try {
     await writeFile(path, html.replace(EMPTY_ROOT, () => `<div id="root">${content}</div>`))
     console.log(`prerender: dist/${file}`)
   }
+
+  await writeFile(new URL('llms.txt', dist), llmsText())
+  console.log('prerender: dist/llms.txt')
 } finally {
   await rm(temp, { recursive: true, force: true })
 }

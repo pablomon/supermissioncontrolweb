@@ -13,15 +13,34 @@
 	"assets": {
 		"directory": "./dist",
 		"binding": "ASSETS",
-		// Lo que ya hacía el sitio: una ruta desconocida devuelve el HTML, no un 404.
-		"not_found_handling": "single-page-application",
+		// Una ruta desconocida devuelve public/404.html con un 404 de verdad. Antes
+		// respondía la portada con un 200, y quien buscaba /llms.txt o un JSON en
+		// /.well-known/ recibía HTML y lo daba por malformado.
+		"not_found_handling": "404-page",
 		// Sin esto /api/notify nunca llega al script: los assets contestan primero y
-		// devuelven la página de respaldo con un 200, así que el formulario parecería
-		// funcionar y no guardaría nada.
+		// devuelven la página de no encontrada, así que el formulario no guardaría nada.
 		"run_worker_first": [
-			"/api/*"
+			"/api/*",
+			// Para contar las descargas de la prueba.
+			"/SuperMissionControl.dmg"
 		]
 	},
+	"durable_objects": {
+		"bindings": [
+			{
+				"name": "DOWNLOADS",
+				"class_name": "DownloadCounter"
+			}
+		]
+	},
+	"migrations": [
+		{
+			"tag": "v1",
+			"new_sqlite_classes": [
+				"DownloadCounter"
+			]
+		}
+	],
 	"kv_namespaces": [
 		{
 			"binding": "NOTIFY",

@@ -1,7 +1,7 @@
 import { config } from '../config'
 import { Eyebrow, Heading, Section } from './ui'
 
-const QUESTIONS = [
+export const QUESTIONS = [
   {
     q: 'Why does it need the Accessibility permission?',
     a: `Because pressing the buttons of another app’s window is something macOS puts behind that permission. It is the only one ${config.name} requests, you grant it by hand in System Settings, and you can revoke it at any time. It asks for no access to your files or camera.`,
